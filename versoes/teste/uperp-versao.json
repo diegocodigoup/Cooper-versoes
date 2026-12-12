@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-12T12:46:11-03:00",
+    "publicadoEm":  "2026-12-12T15:15:17-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
@@ -16,15 +16,15 @@
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
-                                    "build":  2,
+                                    "build":  1,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/UpERP-versoes/releases/download/v1.0.1-2/UpERP-Android-v1.0.1-2.apk"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-1/Cooper-Android-v1.0.1-1.apk"
                                              ],
-                                    "sha256":  "e076f2d488e884d6d231932ffc893244683d916e7defea4f4779e84c2485e52e",
-                                    "tamanho":  207115803,
-                                    "versaoBanco":  147,
+                                    "sha256":  "cb0d3a9e874a9ae1cc07604bcf38abdb892c522dadb15b7e1ed0e381bcf75ba3",
+                                    "tamanho":  238068885,
+                                    "versaoBanco":  179,
                                     "obrigatoria":  false,
-                                    "notas":  "Primeira versão de teste: atualização automática do sistema"
+                                    "notas":  "Cooper 1.0.1: primeira versão com o novo nome (instalação nova)"
                                 }
                 }
 }
