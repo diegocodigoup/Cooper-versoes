@@ -1,18 +1,18 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-08T12:50:33-03:00",
+    "publicadoEm":  "2026-12-12T12:46:11-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
-                                    "build":  5,
+                                    "build":  1,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/UpERP-versoes/releases/download/v1.0.1-5/UpERP-Windows-v1.0.1-5.zip"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-1/Cooper-Windows-v1.0.1-1.zip"
                                              ],
-                                    "sha256":  "19e4031641a0c9e10aac20460cf691a3afee796757b099e36036aaf96704894b",
-                                    "tamanho":  122184563,
-                                    "versaoBanco":  175,
+                                    "sha256":  "8b1683d137527ecb91c58be24e0e7e2127a8eec26d19dff4a074c25daa11425b",
+                                    "tamanho":  79657660,
+                                    "versaoBanco":  179,
                                     "obrigatoria":  false,
-                                    "notas":  "Versão de teste 1.0.1+5"
+                                    "notas":  "Cooper 1.0.1: primeira versão com o novo nome (instalação nova)"
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
