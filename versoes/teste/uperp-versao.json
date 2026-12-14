@@ -1,30 +1,30 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-12T15:15:17-03:00",
+    "publicadoEm":  "2026-12-14T16:03:16-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
-                                    "build":  1,
+                                    "build":  6,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-1/Cooper-Windows-v1.0.1-1.zip"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-6/Cooper-Windows-v1.0.1-6.zip"
                                              ],
-                                    "sha256":  "8b1683d137527ecb91c58be24e0e7e2127a8eec26d19dff4a074c25daa11425b",
-                                    "tamanho":  79657660,
-                                    "versaoBanco":  179,
+                                    "sha256":  "d10ad62f49043515ffd5db708d52d62c9ec680f1604f39ece1ae1570ac53fe54",
+                                    "tamanho":  81273978,
+                                    "versaoBanco":  180,
                                     "obrigatoria":  false,
-                                    "notas":  "Cooper 1.0.1: primeira versão com o novo nome (instalação nova)"
+                                    "notas":  "Cooper 1.0.1+6: versão de teste com o main até o PR 732."
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
-                                    "build":  1,
+                                    "build":  6,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-1/Cooper-Android-v1.0.1-1.apk"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-6/Cooper-Android-v1.0.1-6.apk"
                                              ],
-                                    "sha256":  "cb0d3a9e874a9ae1cc07604bcf38abdb892c522dadb15b7e1ed0e381bcf75ba3",
-                                    "tamanho":  238068885,
-                                    "versaoBanco":  179,
+                                    "sha256":  "c85465788b71dcd1a3871a3743cd3af418f4fbacd092fcbb13e219c9dd0cf8c3",
+                                    "tamanho":  247288151,
+                                    "versaoBanco":  180,
                                     "obrigatoria":  false,
-                                    "notas":  "Cooper 1.0.1: primeira versão com o novo nome (instalação nova)"
+                                    "notas":  "Cooper 1.0.1+6: versão de teste com o main até o PR 732."
                                 }
                 }
 }
