@@ -1,30 +1,30 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-17T22:25:45-03:00",
+    "publicadoEm":  "2026-12-19T15:04:12-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
-                                    "build":  7,
+                                    "build":  8,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-7/Cooper-Windows-v1.0.1-7.zip"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-8/Cooper-Windows-v1.0.1-8.zip"
                                              ],
-                                    "sha256":  "9d0c9b2fd5a73e7dc0c2dc681f0ecc87a2c1af5176ddb64b24bcbe2d4621b5e9",
-                                    "tamanho":  101522041,
-                                    "versaoBanco":  206,
+                                    "sha256":  "d319addef45bb33001b071cb70a46017e73df8da7bd700bb323e33f1b2883da9",
+                                    "tamanho":  103727179,
+                                    "versaoBanco":  210,
                                     "obrigatoria":  false,
-                                    "notas":  "Servidor Cooper junto com a versão (pasta servidor); sincronização entre bases completa (conflitos lado a lado, movimentos sobem, posse do pedido, várias empresas); alteração em massa nos cadastros; árvore nas listas; status do relatório; tipos da estação; ajustes no PDV, financeiro e telas"
+                                    "notas":  "Segunda tela do PDV (monitor do cliente com QR do PIX, CPF, gorjeta e imagens da loja); busca de produtos nova no PDV (palavras, relevância, filtro, painel de detalhes, similares e sugeridos, erro de digitação, consulta de preço); série da nota pela estação; regras e filtros com pesquisa; fechar o sistema sem travar; Ctrl+D pede o CPF"
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
-                                    "build":  7,
+                                    "build":  8,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-7/Cooper-Android-v1.0.1-7.apk"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-8/Cooper-Android-v1.0.1-8.apk"
                                              ],
-                                    "sha256":  "d28ffe3aa6e63dc3da7dae75725fe301eba6823475d07a0432b2471a7c369564",
-                                    "tamanho":  257158218,
-                                    "versaoBanco":  206,
+                                    "sha256":  "8d03b50457837a6efa228f5c9bbd6c8387e102e9da5e8fbe3a0ba1a89773a2e4",
+                                    "tamanho":  261091295,
+                                    "versaoBanco":  210,
                                     "obrigatoria":  false,
-                                    "notas":  "Servidor Cooper junto com a versão (pasta servidor); sincronização entre bases completa (conflitos lado a lado, movimentos sobem, posse do pedido, várias empresas); alteração em massa nos cadastros; árvore nas listas; status do relatório; tipos da estação; ajustes no PDV, financeiro e telas"
+                                    "notas":  "Segunda tela do PDV (monitor do cliente com QR do PIX, CPF, gorjeta e imagens da loja); busca de produtos nova no PDV (palavras, relevância, filtro, painel de detalhes, similares e sugeridos, erro de digitação, consulta de preço); série da nota pela estação; regras e filtros com pesquisa; fechar o sistema sem travar; Ctrl+D pede o CPF"
                                 }
                 }
 }
