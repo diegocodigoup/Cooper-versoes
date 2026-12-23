@@ -1,30 +1,30 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-22T22:27:24-03:00",
+    "publicadoEm":  "2026-12-23T19:37:12-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
-                                    "build":  8,
+                                    "build":  9,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-8/Cooper-Windows-v1.0.1-8.zip"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-9/Cooper-Windows-v1.0.1-9.zip"
                                              ],
-                                    "sha256":  "d319addef45bb33001b071cb70a46017e73df8da7bd700bb323e33f1b2883da9",
-                                    "tamanho":  103727179,
-                                    "versaoBanco":  210,
+                                    "sha256":  "3e5c65a7e07876acdddd90144c7a1f9436ab3bce87e22e1416888ffe7d668aa6",
+                                    "tamanho":  104766484,
+                                    "versaoBanco":  231,
                                     "obrigatoria":  false,
-                                    "notas":  "Segunda tela do PDV (monitor do cliente com QR do PIX, CPF, gorjeta e imagens da loja); busca de produtos nova no PDV (palavras, relevância, filtro, painel de detalhes, similares e sugeridos, erro de digitação, consulta de preço); série da nota pela estação; regras e filtros com pesquisa; fechar o sistema sem travar; Ctrl+D pede o CPF"
+                                    "notas":  "IMendes: tributação pelos grupos, saneamento, consulta ao vender e na compra. Ferramenta da reforma tributária (IBS, CBS e Imposto Seletivo) com a Calculadora da Receita. DANFE personalizável no gerador de relatórios e novas configurações do DANFE. Busca inteligente em todos os cadastros (palavras em qualquer ordem, som parecido, erro de digitação). Correção ortográfica nos campos de texto. Máquinas de cartão SPIn (EUA). Cadastro de impressoras. Versão do sistema e do banco no rodapé. Pacote do Windows com as DLLs essenciais (VC++ e cliente Firebird 64) e aviso quando falta alguma. Melhorias no PDV, no caixa e nas telas no padrão da manutenção."
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
-                                    "build":  8,
+                                    "build":  9,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-8/Cooper-Android-v1.0.1-8.apk"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-9/Cooper-Android-v1.0.1-9.apk"
                                              ],
-                                    "sha256":  "8d03b50457837a6efa228f5c9bbd6c8387e102e9da5e8fbe3a0ba1a89773a2e4",
-                                    "tamanho":  261091295,
-                                    "versaoBanco":  210,
+                                    "sha256":  "9038bfdc8dc3db6a080a9e39dc5d9977259a9b254b5c75a8708fc7fbcbfce544",
+                                    "tamanho":  251325219,
+                                    "versaoBanco":  231,
                                     "obrigatoria":  false,
-                                    "notas":  "Segunda tela do PDV (monitor do cliente com QR do PIX, CPF, gorjeta e imagens da loja); busca de produtos nova no PDV (palavras, relevância, filtro, painel de detalhes, similares e sugeridos, erro de digitação, consulta de preço); série da nota pela estação; regras e filtros com pesquisa; fechar o sistema sem travar; Ctrl+D pede o CPF"
+                                    "notas":  "IMendes: tributação pelos grupos, saneamento, consulta ao vender e na compra. Ferramenta da reforma tributária (IBS, CBS e Imposto Seletivo) com a Calculadora da Receita. DANFE personalizável no gerador de relatórios e novas configurações do DANFE. Busca inteligente em todos os cadastros (palavras em qualquer ordem, som parecido, erro de digitação). Correção ortográfica nos campos de texto. Máquinas de cartão SPIn (EUA). Cadastro de impressoras. Versão do sistema e do banco no rodapé. Pacote do Windows com as DLLs essenciais (VC++ e cliente Firebird 64) e aviso quando falta alguma. Melhorias no PDV, no caixa e nas telas no padrão da manutenção."
                                 },
                     "linux":  {
                                   "versao":  "1.0.1",
