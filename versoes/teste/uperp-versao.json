@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-19T15:04:12-03:00",
+    "publicadoEm":  "2026-12-22T22:27:24-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
@@ -25,6 +25,18 @@
                                     "versaoBanco":  210,
                                     "obrigatoria":  false,
                                     "notas":  "Segunda tela do PDV (monitor do cliente com QR do PIX, CPF, gorjeta e imagens da loja); busca de produtos nova no PDV (palavras, relevância, filtro, painel de detalhes, similares e sugeridos, erro de digitação, consulta de preço); série da nota pela estação; regras e filtros com pesquisa; fechar o sistema sem travar; Ctrl+D pede o CPF"
-                                }
+                                },
+                    "linux":  {
+                                  "versao":  "1.0.1",
+                                  "build":  8,
+                                  "urls":  [
+                                               "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-8/Cooper-Linux-v1.0.1-8.tar.gz"
+                                           ],
+                                  "sha256":  "b4ca9002d5eb598e7892c3f4b9f999dc088b581d5412523144ba233840e86c65",
+                                  "tamanho":  49938318,
+                                  "versaoBanco":  210,
+                                  "obrigatoria":  false,
+                                  "notas":  "Primeira versão de teste para Linux (x64, Ubuntu 24.04 ou mais novo). No Linux ainda não há nota fiscal, boleto, PIX, TEF nem balança; a atualização automática no Linux vale a partir da próxima versão."
+                              }
                 }
 }
