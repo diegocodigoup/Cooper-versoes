@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-23T19:37:12-03:00",
+    "publicadoEm":  "2026-12-23T19:58:49-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
@@ -28,15 +28,15 @@
                                 },
                     "linux":  {
                                   "versao":  "1.0.1",
-                                  "build":  8,
+                                  "build":  9,
                                   "urls":  [
-                                               "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-8/Cooper-Linux-v1.0.1-8.tar.gz"
+                                               "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-9/Cooper-Linux-v1.0.1-9.tar.gz"
                                            ],
-                                  "sha256":  "b4ca9002d5eb598e7892c3f4b9f999dc088b581d5412523144ba233840e86c65",
-                                  "tamanho":  49938318,
-                                  "versaoBanco":  210,
+                                  "sha256":  "a701600f4db4772de893bb8fcff58e0892d5af256ead6c79ea99174d8a1c51b8",
+                                  "tamanho":  61112649,
+                                  "versaoBanco":  231,
                                   "obrigatoria":  false,
-                                  "notas":  "Primeira versão de teste para Linux (x64, Ubuntu 24.04 ou mais novo). No Linux ainda não há nota fiscal, boleto, PIX, TEF nem balança; a atualização automática no Linux vale a partir da próxima versão."
+                                  "notas":  "IMendes: tributação pelos grupos, saneamento, consulta ao vender e na compra. Ferramenta da reforma tributária (IBS, CBS e Imposto Seletivo) com a Calculadora da Receita. DANFE personalizável no gerador de relatórios e novas configurações do DANFE. Busca inteligente em todos os cadastros (palavras em qualquer ordem, som parecido, erro de digitação). Correção ortográfica nos campos de texto. Máquinas de cartão SPIn (EUA). Cadastro de impressoras. Versão do sistema e do banco no rodapé. Pacote do Windows com as DLLs essenciais (VC++ e cliente Firebird 64) e aviso quando falta alguma. Melhorias no PDV, no caixa e nas telas no padrão da manutenção. No Linux ainda não há nota fiscal, boleto, PIX, TEF nem balança."
                               }
                 }
 }
