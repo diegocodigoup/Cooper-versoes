@@ -1,42 +1,42 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-23T19:58:49-03:00",
+    "publicadoEm":  "2026-12-26T11:04:02-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
-                                    "build":  9,
+                                    "build":  10,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-9/Cooper-Windows-v1.0.1-9.zip"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-10/Cooper-Windows-v1.0.1-10.zip"
                                              ],
-                                    "sha256":  "3e5c65a7e07876acdddd90144c7a1f9436ab3bce87e22e1416888ffe7d668aa6",
-                                    "tamanho":  104766484,
-                                    "versaoBanco":  231,
+                                    "sha256":  "d675c1a31a1dd064bfdcb178e54c32512f6297d56b8eb1848beeceb4f1f245e3",
+                                    "tamanho":  111129999,
+                                    "versaoBanco":  247,
                                     "obrigatoria":  false,
-                                    "notas":  "IMendes: tributação pelos grupos, saneamento, consulta ao vender e na compra. Ferramenta da reforma tributária (IBS, CBS e Imposto Seletivo) com a Calculadora da Receita. DANFE personalizável no gerador de relatórios e novas configurações do DANFE. Busca inteligente em todos os cadastros (palavras em qualquer ordem, som parecido, erro de digitação). Correção ortográfica nos campos de texto. Máquinas de cartão SPIn (EUA). Cadastro de impressoras. Versão do sistema e do banco no rodapé. Pacote do Windows com as DLLs essenciais (VC++ e cliente Firebird 64) e aviso quando falta alguma. Melhorias no PDV, no caixa e nas telas no padrão da manutenção."
+                                    "notas":  "Versão de teste 1.0.1+10"
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
-                                    "build":  9,
+                                    "build":  10,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-9/Cooper-Android-v1.0.1-9.apk"
+                                                 "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-10/Cooper-Android-v1.0.1-10.apk"
                                              ],
-                                    "sha256":  "9038bfdc8dc3db6a080a9e39dc5d9977259a9b254b5c75a8708fc7fbcbfce544",
-                                    "tamanho":  251325219,
-                                    "versaoBanco":  231,
+                                    "sha256":  "a3372831864847befeabeb0989ce0b3add38efee88cffd7fd93b518d10a18417",
+                                    "tamanho":  260116402,
+                                    "versaoBanco":  247,
                                     "obrigatoria":  false,
-                                    "notas":  "IMendes: tributação pelos grupos, saneamento, consulta ao vender e na compra. Ferramenta da reforma tributária (IBS, CBS e Imposto Seletivo) com a Calculadora da Receita. DANFE personalizável no gerador de relatórios e novas configurações do DANFE. Busca inteligente em todos os cadastros (palavras em qualquer ordem, som parecido, erro de digitação). Correção ortográfica nos campos de texto. Máquinas de cartão SPIn (EUA). Cadastro de impressoras. Versão do sistema e do banco no rodapé. Pacote do Windows com as DLLs essenciais (VC++ e cliente Firebird 64) e aviso quando falta alguma. Melhorias no PDV, no caixa e nas telas no padrão da manutenção."
+                                    "notas":  "Versão de teste 1.0.1+10"
                                 },
                     "linux":  {
                                   "versao":  "1.0.1",
-                                  "build":  9,
+                                  "build":  10,
                                   "urls":  [
-                                               "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-9/Cooper-Linux-v1.0.1-9.tar.gz"
+                                               "https://github.com/diegocodigoup/Cooper-versoes/releases/download/v1.0.1-10/Cooper-Linux-v1.0.1-10.tar.gz"
                                            ],
-                                  "sha256":  "a701600f4db4772de893bb8fcff58e0892d5af256ead6c79ea99174d8a1c51b8",
-                                  "tamanho":  61112649,
-                                  "versaoBanco":  231,
+                                  "sha256":  "f6e7bbb86aceb6ba0c2b10962ca1b7ab963d31a1ab3b903cd9df414d713864fa",
+                                  "tamanho":  68292639,
+                                  "versaoBanco":  247,
                                   "obrigatoria":  false,
-                                  "notas":  "IMendes: tributação pelos grupos, saneamento, consulta ao vender e na compra. Ferramenta da reforma tributária (IBS, CBS e Imposto Seletivo) com a Calculadora da Receita. DANFE personalizável no gerador de relatórios e novas configurações do DANFE. Busca inteligente em todos os cadastros (palavras em qualquer ordem, som parecido, erro de digitação). Correção ortográfica nos campos de texto. Máquinas de cartão SPIn (EUA). Cadastro de impressoras. Versão do sistema e do banco no rodapé. Pacote do Windows com as DLLs essenciais (VC++ e cliente Firebird 64) e aviso quando falta alguma. Melhorias no PDV, no caixa e nas telas no padrão da manutenção. No Linux ainda não há nota fiscal, boleto, PIX, TEF nem balança."
+                                  "notas":  "Versão de teste 1.0.1+10"
                               }
                 }
 }
